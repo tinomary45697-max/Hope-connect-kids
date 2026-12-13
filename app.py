@@ -2,7 +2,7 @@ import streamlit as st
 
 # --- PAGE SETUP ---
 st.set_page_config(page_title="Hope Connect Kids", page_icon="💛", layout="wide")
-
+st.image("logo.png", width=250)
 # --- COLORS: Blue + Orange + White (Hope Connect Kids) ---
 st.markdown("""
 <style>
@@ -16,7 +16,7 @@ h1, h2, h3 { color: #0B3D91; }
 # --- HEADER ---
 st.title("💛 Hope Connect Kids")
 st.subheader("Connecting Hope. Restoring Dignity.")
-st.write("WASH • Nutrition • Health • Education | Mbale, Uganda")
+st.write("WASH • Nutrition • Health • Education | Uganda")
 st.divider()
 
 # --- CHILDREN DATA ---
