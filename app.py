@@ -117,5 +117,5 @@ with tab3:
 
 # --- FOOTER ---
 st.divider()
-st.write("**Hope Connect Kids — Mbale** | Contact: +256755453313 / +256789876277")
+st.write("**Hope Connect Kids** | Contact: +256755453313 / +256789876277")
 st.write("Vision: A world where every child grows up healthy, nourished, educated, and connected.")
